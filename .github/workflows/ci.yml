@@ -6,4 +6,4 @@ jobs:
     with:
       script: scripts/format_code.sh
   ci:
-    uses: karnkaul/cpp_workflows/.github/workflows/modules_ci.yml@v1
+    uses: karnkaul/cpp_workflows/.github/workflows/modules_ci.yml@develop
